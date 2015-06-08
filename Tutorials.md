@@ -1,3 +1,0 @@
-# Sentinel tutorials
-
-- Extending Sentinel

@@ -9,7 +9,7 @@ Create a new User model and save it somewhere on your application, just make sur
 ```php
 namespace App;
 
-class User extends Cartalyst\Sentinel\Users\EloquentUser
+class User extends \Cartalyst\Sentinel\Users\EloquentUser
 {
 }
 ```

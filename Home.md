@@ -1,1 +1,3 @@
-# Sentinel
+# Sentinel Tutorials
+
+- [[Extending Sentinel]]

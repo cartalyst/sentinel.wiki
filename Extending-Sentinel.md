@@ -1,4 +1,4 @@
-Extending Sentinel is extremely easily and quite straightforward.
+Extending Sentinel is extremely easy and straightforward.
 
 You can extend almost anything, but i'll be showing on how to change the User model, but following this should work for most of the stuff on Sentinel.
 

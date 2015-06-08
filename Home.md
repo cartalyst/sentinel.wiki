@@ -1,1 +1,1 @@
-Welcome to the sentinel wiki!
+# Sentinel

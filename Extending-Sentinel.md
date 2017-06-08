@@ -53,7 +53,14 @@ Now open the configuration file with one of the above paths and update the `mode
 
 This can be done **almost** anywhere on your application, either on the routes file, a custom service provider (recommended), etc..
 
-The usage is simple, just call `Sentinel::getUserRepository()->setModel('App\User');` and thats it.
+The usage is simple, just call:
+
+```
+Sentinel::getUserRepository()->setModel('App\User');
+Sentinel::getPersistenceRepository()->setUsersModel('App\User');
+```
+
+Thats it.
 
 ---
 
